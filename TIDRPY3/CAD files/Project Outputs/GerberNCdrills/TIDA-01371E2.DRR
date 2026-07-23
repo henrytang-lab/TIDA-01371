@@ -1,0 +1,22 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: TIDA-01371-E2.PcbDoc   5/14/2024  12:51:46 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : TIDA-01371E2.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      8mil (0.2mm)                                              Round             10        PTH        2.28inch (58.00mm)
+T2      12mil (0.305mm)                                           Round             8         PTH        5.58inch (141.74mm)
+T3      16mil (0.406mm)                                           Round             82        PTH        24.31inch (617.59mm)
+T4      33mil (0.85mm)                                            Round             4         PTH        0.61inch (15.59mm)
+T5      39mil (1mm)                                               Round             18        PTH        4.78inch (121.54mm)
+T6      43mil (1.1mm)                                             Round             18        PTH        8.32inch (211.38mm)
+T7      51mil (1.3mm)                                             Round             8         PTH        10.97inch (278.75mm)
+T8      115mil (2.921mm)                                          Round             4         PTH        5.59inch (141.86mm)
+T9      126mil (3.2mm)                                            Round             4         PTH        11.56inch (293.63mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              156
+
+Total Processing Time (hh:mm:ss) : 00:00:00

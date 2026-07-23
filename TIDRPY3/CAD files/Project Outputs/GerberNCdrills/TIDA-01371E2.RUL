@@ -1,0 +1,15 @@
+DRC Rules Export File for PCB: C:\Reference\TIDA-01371\TIDRPY3\CAD files\TIDA-01371-E2.PcbDoc
+RuleKind=Clearance|RuleName=Clearance_u1|Scope=Board|Minimum=6.80
+RuleKind=Width|RuleName=Width_power|Scope=Board|Minimum=10.00
+RuleKind=Clearance|RuleName=Poly_ All|Scope=Board|Minimum=15.00
+RuleKind=Clearance|RuleName=SMT Pin Via|Scope=Board|Minimum=8.00
+RuleKind=Clearance|RuleName=Via to Via|Scope=Board|Minimum=8.00
+RuleKind=MinimumAnnularRing|RuleName=MinimumAnnularRing|Scope=Board|Minimum=5.91
+RuleKind=MinimumAnnularRing|RuleName=MinimumAnnularRing_ThermalPadVias|Scope=Board|Minimum=5.91
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=2.50
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=10.00
+RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=8.00
+RuleKind=Clearance|RuleName=Poly_Poly|Scope=Board|Minimum=20.00
+RuleKind=Clearance|RuleName=Less Than 9 mils from PAD to PAD|Scope=Board|Minimum=7.70
+RuleKind=Clearance|RuleName=Clearance_H3_H2|Scope=Board|Minimum=40.00

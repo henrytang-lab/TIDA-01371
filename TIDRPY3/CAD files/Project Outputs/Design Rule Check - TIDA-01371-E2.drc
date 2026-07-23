@@ -1,0 +1,78 @@
+Protel Design System Design Rule Check
+PCB File : C:\Reference\TIDA-01371\TIDRPY3\CAD files\TIDA-01371-E2.PcbDoc
+Date     : 5/14/2024
+Time     : 12:48:51 PM
+
+Processing Rule : Clearance Constraint (Gap=8mil) (IsVia),(IsVia)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=8mil) (IsVia),(IsSMTPin)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=40mil) (InComponentClass('Mounting Holes')),(InPolygon)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=7.7mil) ((InPadClass('Less than 9 Mil Clearance'))),((InPadClass('All Pads')))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=8mil) (All),(All)
+   Violation between Clearance Constraint: (Collision < 8mil) Between Arc (115mil,3220mil) on Top Layer And Pad FID2-1(115mil,3220mil) on Top Layer 
+   Violation between Clearance Constraint: (Collision < 8mil) Between Arc (135mil,125mil) on Top Layer And Pad FID1-1(135mil,125mil) on Top Layer 
+   Violation between Clearance Constraint: (Collision < 8mil) Between Arc (5055mil,460mil) on Top Layer And Pad FID3-1(5055mil,460mil) on Top Layer 
+   Violation between Clearance Constraint: (5.52mil < 8mil) Between Pad H1-1(188mil,916mil) on Multi-Layer And Track (20mil,20mil)(20mil,3326mil) on Keep-Out Layer 
+   Violation between Clearance Constraint: (7.52mil < 8mil) Between Pad H3-1(5180mil,3156mil) on Multi-Layer And Track (20mil,3326mil)(5360mil,3326mil) on Keep-Out Layer 
+   Violation between Clearance Constraint: (5.52mil < 8mil) Between Pad H4-1(188mil,2380mil) on Multi-Layer And Track (20mil,20mil)(20mil,3326mil) on Keep-Out Layer 
+Rule Violations :6
+
+Processing Rule : Clearance Constraint (Gap=6.8mil) (InPadClass('u1')),(IsPad)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=15mil) (InPolygon),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=20mil) (InPolygon),(InPolygon)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=10mil) (Max=200mil) (Preferred=20mil) (InNetClass('power'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=10mil) (Max=200mil) (Preferred=20mil) (All)
+Rule Violations :0
+
+Processing Rule : Routing Layers(All)
+Rule Violations :0
+
+Processing Rule : Routing Via (MinHoleWidth=7.874mil) (MaxHoleWidth=16mil) (PreferredHoleWidth=16mil) (MinWidth=19.685mil) (MaxWidth=30mil) (PreferedWidth=30mil) (InNetClass('power'))
+Rule Violations :0
+
+Processing Rule : Routing Via (MinHoleWidth=7.874mil) (MaxHoleWidth=16mil) (PreferredHoleWidth=12mil) (MinWidth=19.685mil) (MaxWidth=32mil) (PreferedWidth=24mil) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=10mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Minimum Annular Ring (Minimum=5.906mil) (IsVia and InAnyComponent)
+Rule Violations :0
+
+Processing Rule : Minimum Annular Ring (Minimum=5.905mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=7.865mil) (Max=251mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 6
+Waived Violations : 0
+Time Elapsed        : 00:00:02

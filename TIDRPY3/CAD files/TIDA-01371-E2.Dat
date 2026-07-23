@@ -1,0 +1,60 @@
+﻿Field=#~Integer~#~50|Field=Fitted~String~Fitted~146|Field=Description~String~Description~146|Field=Designator~String~Designator~146|Field=PartNumber~String~PartNumber~146|Field=Quantity~Integer~Quantity~146|Field=Manufacturer~String~Manufacturer~146|Field=PackageReference~String~PackageReference~146|Field=Value~String~Value~146|Field=Alternate Manufacturer~String~Alternate Manufacturer~146|Field=Alternate PartNumber~String~Alternate PartNumber~146|ReportField=Currency~USD|ReportField=ProductionQuantity~100|ReportField=ProjectFileName~TIDA-01371-E2.PrjPcb|ReportField=ProjectFullPath~D:\important\Medical\Ultrasound\TI Designs\LDO\Layout\Version-E2\Final Database TIDA-01371-E2_20161208\Final Database TIDA-01371-E2_20161208\Final Database TIDA-01371-E2_20161208\TIDA-01371-E2.PrjPcb|ReportField=Title~BOM (EVM format) For Variant [001] of Project [TIDA-01371-E2.PrjPcb] (No PCB Document Selected)|ReportField=TotalQuantity~117|ReportField=ReportTime~9:54:48 AM|ReportField=ReportDate~12/9/2016|ReportField=ReportDateTime~12/9/2016 9:54:48 AM|ReportField=OutputName~BOM (EVM format)|ReportField=OutputType~BOM_PartType|ReportField=GeneratorName~BOM|ReportField=GeneratorDescription~Bill of Materials|ReportField=VariantName~001|ReportField=EVM_Orderable~NA|ReportField=CopyrightYear~2016|ReportField=PCB_Layout~Avinash N|ReportField=PCB_Rev~E2|ReportField=PRJ_Customer~Public Release|ReportField=PRJ_Engineer~Sanjay Pithadia|ReportField=PRJ_Number~TIDA-01371|ReportField=PRJ_Title~Floating Tracking Programmable Regulator|ReportField=SCH_Rev~E2|ReportField=TechSupport~http://www.ti.com/support|ReportField=TID~TIDA-01371|ReportField=Address1~Not shown in title block|ReportField=Address2~Not shown in title block|ReportField=Address3~Not shown in title block|ReportField=Address4~Not shown in title block|ReportField=Application_BuildNumber~|ReportField=ApprovedBy~Not shown in title block|ReportField=Author~Not shown in title block|ReportField=CheckedBy~Not shown in title block|ReportField=CompanyName~Not shown in title block|ReportField=ConfigurationParameters~|ReportField=ConfiguratorName~|ReportField=CurrentDate~12/9/2016|ReportField=CurrentTime~9:32:27 AM|ReportField=Date~Not shown in title block|ReportField=DocumentFullPathAndName~D:\important\Medical\Ultrasound\TI Designs\LDO\Layout\Version-E2\Final Database TIDA-01371-E2_20161208\Final Database TIDA-01371-E2_20161208\Final Database TIDA-01371-E2_20161208\TIDA-01371_E2_Block_Diagram.SchDoc|ReportField=DocumentName~TIDA-01371_E2_Block_Diagram.SchDoc|ReportField=DocumentNumber~1|ReportField=DrawnBy~Sanjay Pithadia|ReportField=Engineer~Not shown in title block|ReportField=ImagePath~Not shown in title block|ReportField=IsUserConfigurable~|ReportField=ModifiedDate~12/9/2016|ReportField=Organization~Not shown in title block|ReportField=PageSetup~Record=PageOptions:CenterHorizontal=True:CenterVertical=True:PrintScale=1.00:XCorrection=1.00:YCorrection=1.00:PrintKind=0:BorderSize=5000000:LeftOffset=0:BottomOffset=0:Orientation=2:PaperLength=1000:PaperWidth=1000:Scale=100:PaperSource=15:PrintQuality=600:MediaType=1:DitherType=10:PaperKind=Letter:PrintScaleMode=1|ReportField=ProjectName~TIDA-01371-E2.PrjPcb|ReportField=Revision~Use project parameter SCH_Rev|ReportField=Rule~|ReportField=SheetNumber~1|ReportField=SheetTotal~4|ReportField=Time~Not shown in title block|ReportField=Title~Block Diagram|ReportField=VersionControl_RevNumber~|ReportField=DataSourceFileName~TIDA-01371-E2.PrjPcb|ReportField=DataSourceFullPath~D:\important\Medical\Ultrasound\TI Designs\LDO\Layout\Version-E2\Final Database TIDA-01371-E2_20161208\Final Database TIDA-01371-E2_20161208\Final Database TIDA-01371-E2_20161208\TIDA-01371-E2.PrjPcb
+1|Fitted|Printed Circuit Board|!PCB|TIDA-01371|1|Any|||-|-
+2|Fitted|CAP, CERM, 10 µF, 25 V, +/- 20%, X5R, 0805|C1, C31, C32|GRM21BR61E106MA73|3|MuRata|0805|10uF||
+3|Fitted|CAP, CERM, 0.1 µF, 50 V, +/- 10%, X7R, 0603|C2, C11, C12, C13, C22|GRM188R71H104KA93D|5|MuRata|0603|0.1uF||
+4|Fitted|CAP, CERM, 1000 pF, 250 V, +/- 10%, X7R, 0805|C3|GRM21AR72E102KW01D|1|MuRata|0805|1000pF||
+5|Fitted|CAP, AL, 330 µF, 200 V, +/- 20%, 0.07385 ohm, TH|C4, C5, C6, C19, C20, C21|EEUED2D331|6|Panasonic|18x40|330uF||
+6|Fitted|CAP, CERM, 1 µF, 250 V, +/- 10%, X7R, 2220|C7|GRM55DR72E105KW01L|1|MuRata|2220|1uF||
+7|Fitted|CAP, CERM, 10 µF, 50 V, +/- 10%, X5R, 1206|C8, C14, C15|C3216X5R1H106K160AB|3|TDK|1206|10uF||
+8|Fitted|CAP, CERM, 0.01 µF, 50 V, +/- 10%, X7R, 0603|C9, C17|GRM188R71H103KA01D|2|MuRata|0603|0.01uF||
+9|Fitted|CAP, CERM, 1 µF, 100 V, +/- 10%, X7S, 0805|C10|C2012X7S2A105K125AB|1|TDK|0805|1uF||
+10|Fitted|CAP, CERM, 330 pF, 250 V, +/- 10%, X7R, 0603|C18|GRM188R72E331KW07D|1|MuRata|0603|330pF||
+11|Fitted|CAP, AL, 4.7 µF, 400 V, +/- 20%, TH|C24|400AX4.7MTA8X9|1|Rubycon|D8xL9mm|4.7uF||
+12|Fitted|CAP, CERM, 0.01 µF, 100 V, +/- 5%, X7R, 0603|C25, C27|06031C103JAT2A|2|AVX|0603|0.01uF||
+13|Fitted|CAP, CERM, 2.2 µF, 50 V, +/- 10%, X5R, 0603|C29|GRM188R61H225KE11D|1|MuRata|0603|2.2uF||
+14|Fitted|CAP, AL, 10 µF, 400 V, +/- 20%, SMD|C30|ULV2G100MNL1GS|1|Nichicon|D10xL13.5mm|10uF||
+15|Fitted|Diode, Zener, 12 V, 500 mW, SOD-123|D1, D3, D4|MMSZ5242B-7-F|3|Diodes Inc.|SOD-123|12V||
+16|Fitted|Diode, Schottky, 100 V, 1 A, SMA|D2|B1100-13-F|1|Diodes Inc.|SMA|100V||
+17|Fitted|Diode, P-N, 150 V, 0.2 A, SOD-323|D5|BAV20WS-TP|1|Micro Commercial Components|SOD-323|150V||
+18|Fitted|Diode, Zener, 20 V, 3 W, SMA|D6, D7|3SMAJ5932B-TP|2|Micro Commercial Components|SMA|20V||
+19|Fitted|Diode, TVS, Uni, 36 V, 75 Vc, SOD-323|D8, D9|CDSOD323-T36S|2|Bourns|SOD-323|36V||
+20|Fitted|Machine Screw, Round, #4-40 x 1/4, Nylon, Philips panhead|H1, H2, H3, H4|NY PMS 440 0025 PH|4|B&F Fastener Supply|Screw|||
+21|Fitted|Standoff, Hex, 0.5"L #4-40 Nylon|H5, H6, H7, H8|1902C|4|Keystone|Standoff||-|-
+22|Fitted|HEAT SINK FOR TI MOD, 50x13.9mm|H13, H14|ATS-TI10P-521-C1-R1|2|Advanced Thermal Solutions|HEAT SINK, 50x13.9mm|||
+23|Fitted|Terminal Block, 2x1, 2.54mm, TH|J1, J2, J5|282834-2|3|TE Connectivity|Terminal Block, 2x1, 2.54mm, TH|||
+24|Fitted|Terminal Block, 6.35mm, 2 Pos, Tin, R/A, TH|J3, J4, J6, J7|393800102|4|Molex|Terminal Block, 6.35mm, 2 Pos, R/A, TH|||
+25|Fitted|Thermal Transfer Printable Labels, 0.650" W x 0.200" H - 10,000 per roll|LBL1|THT-14-423-10|1|Brady|PCB Label 0.650"H x 0.200"W||-|-
+26|Fitted|MOSFET, N-CH, 100 V, 86 A, KCS0003B (TO-220-3)|Q1, Q2, Q10, Q11, Q13, Q14|CSD19533KCS|6|Texas Instruments|KCS0003B|100V|None|
+27|Fitted|Transistor, PNP, 150 V, 0.5 A, SOT-23|Q3, Q4, Q7, Q8, Q12, Q15|MMBT5401LT1G|6|ON Semiconductor|SOT-23|150 V||
+28|Fitted|Transistor, NPN, 300 V, 0.5 A, SOT-23|Q5, Q6, Q9|FMMT497|3|Zetex|SOT-23|300 V||
+29|Fitted|RES, 0.47, 1%, 2 W, 2512|R1, R2, R28, R29, R31, R32|CSRN2512FKR470|6|Stackpole Electronics Inc|2512|0.47||
+30|Fitted|RES, 47, 5%, 0.125 W, 0805|R3, R4, R24, R25, R30, R33|CRCW080547R0JNEA|6|Vishay-Dale|0805|47||
+31|Fitted|RES, 390 k, 0.5%, 0.1 W, 0805|R5|RR1220P-394-D|1|Susumu Co Ltd|0805|390k||
+32|Fitted|RES, 1.00 k, 1%, 0.125 W, 0805|R6, R15, R17, R22, R45|CRCW08051K00FKEA|5|Vishay-Dale|0805|1.00k||
+33|Fitted|RES, 22 k, 5%, 0.125 W, 0805|R7|CRCW080522K0JNEA|1|Vishay-Dale|0805|22k||
+34|Fitted|RES, 2.2 k, 5%, 0.125 W, 0805|R8|CRCW08052K20JNEA|1|Vishay-Dale|0805|2.2k||
+35|Fitted|RES, 47, 5%, 0.25 W, 1206|R10, R37, R46|CRCW120647R0JNEA|3|Vishay-Dale|1206|47||
+36|Fitted|RES, 1.37 k, 1%, 0.125 W, 0805|R11|CRCW08051K37FKEA|1|Vishay-Dale|0805|1.37k||
+37|Fitted|RES, 20.5 k, 1%, 0.125 W, 0805|R12|CRCW080520K5FKEA|1|Vishay-Dale|0805|20.5k||
+38|Fitted|RES, 10.0 k, 1%, 0.25 W, 1206|R13, R14, R23, R27|CRCW120610K0FKEA|4|Vishay-Dale|1206|10.0k||
+39|Fitted|RES, 90.9 k, 1%, 0.125 W, 0805|R16|CRCW080590K9FKEA|1|Vishay-Dale|0805|90.9k||
+40|Fitted|RES, 47.0 k, 0.1%, 0.125 W, 0805|R18|RT0805BRD0747KL|1|Yageo America|0805|47.0k||
+41|Fitted|RES, 1.00 M, 0.1%, 0.125 W, 0805|R19|RG2012P-105-B-T5|1|Susumu Co Ltd|0805|1.00Meg||
+42|Fitted|RES, 390 k, 5%, 0.125 W, 0805|R20|ERJ-6GEYJ394V|1|Panasonic|0805|390k||
+43|Fitted|RES, 1.80 k, 0.5%, 0.1 W, 0805|R21|RR1220P-182-D|1|Susumu Co Ltd|0805|1.80k||
+44|Fitted|RES, 24.9 k, 1%, 0.125 W, 0805|R26|CRCW080524K9FKEA|1|Vishay-Dale|0805|24.9k||
+45|Fitted|RES, 22, 5%, 0.75 W, AEC-Q200 Grade 0, 2010|R35|CRCW201022R0JNEF|1|Vishay-Dale|2010|22||
+46|Fitted|RES, 1.00 k, 1%, 0.1 W, 0603|R39, R41, R42, R43, R44|CRCW06031K00FKEA|5|Vishay-Dale|0603|1.00k||
+47|Fitted|RES, 4.7 k, 5%, 0.1 W, 0603|R47|CRCW06034K70JNEA|1|Vishay-Dale|0603|4.7k||
+48|Fitted|36-V, Single-Supply, Low-Power Operational Amplifiers for Cost-Sensitive Systems, DBV0005A (SOT-5)|U1|TLV171IDBVR|1|Texas Instruments|DBV0005A||Texas Instruments|TLV171IDBVT
+49|Fitted|36-V, 1-A, 4-uVRMS, RF LDO Voltage Regulator, RGW0020A (VQFN-20)|U2|TPS7A4701RGWR|1|Texas Instruments|RGW0020A||Texas Instruments|TPS7A4701RGWT
+50|Fitted|36-V, Single-Supply, Low-Power Operational Amplifier for Cost-Sensitive Systems, D0008A (SOIC-8)|U3|TLV2171IDR|1|Texas Instruments|D0008A||Texas Instruments|
+51|Fitted|Single Output High PSRR LDO, 1 A, Adjustable -1.18 to -33 V Output, -3 to -36 V Input, with Ultra-Low Noise, 20-pin VQFN (RGW), -40 to 125 degC, Green (RoHS & no Sb/Br)|U4|TPS7A3301RGWR|1|Texas Instruments|RGW0020A||Texas Instruments|Equivalent
+52|Not Fitted|CAP, CERM, 1 µF, 250 V, +/- 10%, X7R, 2220|C16|GRM55DR72E105KW01L|0|MuRata|2220|1uF||
+53|Not Fitted|CAP, AL, 4.7 µF, 400 V, +/- 20%, TH|C23|400AX4.7MTA8X9|0|Rubycon|D8xL9mm|4.7uF||
+54|Not Fitted|CAP, CERM, 0.1 µF, 50 V, +/- 10%, X7R, 0603|C26, C28|GRM188R71H104KA93D|0|MuRata|0603|0.1uF||
+55|Not Fitted|Fiducial mark.  There is nothing to buy or mount.|FID1, FID2, FID3|N/A|0|N/A|Fiducial|||
+56|Not Fitted|RES, 0, 5%, 0.333 W, 0805|R9, R36|CRCW08050000Z0EAHP|0|Vishay-Dale|0805|0||
+57|Not Fitted|RES, 22, 5%, 0.75 W, AEC-Q200 Grade 0, 2010|R34|CRCW201022R0JNEF|0|Vishay-Dale|2010|22||
+58|Not Fitted|RES, 1.00 M, 0.1%, 0.125 W, 0805|R38|RG2012P-105-B-T5|0|Susumu Co Ltd|0805|1.00Meg||
+59|Not Fitted|RES, 1.00 M, 1%, 0.25 W, 1206|R40|CRCW12061M00FKEA|0|Vishay-Dale|1206|1.00Meg||
